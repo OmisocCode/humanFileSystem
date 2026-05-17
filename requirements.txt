@@ -1,0 +1,8 @@
+flask
+flask-cors
+chromadb
+requests
+faster-whisper
+PyMuPDF
+python-docx
+python-dotenv

@@ -1,0 +1,48 @@
+# Claude Code
+.claude/
+
+# Markdown interni di sviluppo (solo root) e cartelle doc interne
+/*.md
+!README.md
+documentazione/
+specifiche/
+
+# Database e indice vettoriale
+chroma_db/
+*.sqlite3
+*.db
+
+# Vault (file utente)
+vault/*
+!vault/.gitkeep
+
+# Secrets
+.env
+.env.local
+.env.*.local
+secrets.*
+credentials.*
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
